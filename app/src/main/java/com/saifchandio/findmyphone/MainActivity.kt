@@ -53,8 +53,11 @@ private fun FindMyPhoneApp() {
                     style = MaterialTheme.typography.bodyMedium
                 )
                 Spacer(modifier = Modifier.height(24.dp))
-                Button(onClick = { /* Listening control will be implemented in a later phase. */ }) {
-                    Text("Listening not available yet")
+                Button(
+                    onClick = {},
+                    enabled = false
+                ) {
+                    Text("Listening — coming in a later phase")
                 }
             }
         }
