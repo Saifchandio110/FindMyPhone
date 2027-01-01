@@ -13,13 +13,13 @@
 - [ ] Build and install a debug APK.
 
 ## Phase 2 — Detector prototype
-- [ ] Define detector interface and capability result model.
+- [x] Add a pure local wake-phrase matching component (recognition engine not connected).
 - [ ] Evaluate local wake-word engines and model licenses.
 - [ ] Implement software detector with explicit user start/stop.
 - [ ] Add truthful listening/error states.
 
 ## Phase 3 — Alarm
-- [ ] Implement alarm playback and stop control.
+- [x] Implement alarm playback and stop control (manual in-app test; device verification pending).
 - [ ] Test silent mode and DND behavior on target device.
 - [ ] Respect Android volume and notification policies.
 
